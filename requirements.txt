@@ -1,0 +1,8 @@
+PyMuPDF>=1.24
+sentence-transformers>=3.0
+chromadb>=0.5
+ipykernel>=6.0
+nbconvert>=7.0
+duckdb>=1.2
+openai>=1.0
+python-dotenv>=1.0
